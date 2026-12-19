@@ -69,7 +69,6 @@ El objetivo de este reporte es identificar patrones de uso, detectar comportamie
 ## Herramientas utilizadas
 - Python
 - pandas
-- numpy
 - seaborn / matplotlib
 - Jupyter Notebook
 
